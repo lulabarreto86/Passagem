@@ -4430,5 +4430,19 @@
       "origem": "REC",
       "destino": "São Paulo"
     }
+  },
+  "JPA-SAO_2027-04_5a7dias_travelpayouts": {
+    "precos": [
+      {
+        "quando": "2026-12-03T08:37:55+00:00",
+        "preco": 939.0
+      }
+    ],
+    "ultimo_alerta": null,
+    "info": {
+      "grupo": "Nacional",
+      "origem": "JPA",
+      "destino": "SAO"
+    }
   }
 }
