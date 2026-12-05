@@ -1421,7 +1421,18 @@
       "https://passageirodeprimeira.com/?p=589178",
       "https://pontospravoar.com/?p=153593",
       "https://pontospravoar.com/?p=150768",
-      "https://pontospravoar.com/?p=153742"
+      "https://pontospravoar.com/?p=153742",
+      "https://passageirodeprimeira.com/?p=588590",
+      "https://passageirodeprimeira.com/?p=587377",
+      "https://passageirodeprimeira.com/?p=587979",
+      "https://passageirodeprimeira.com/?p=588668",
+      "https://passageirodeprimeira.com/?p=556569",
+      "https://passageirodeprimeira.com/?p=589362",
+      "https://pontospravoar.com/?p=153861",
+      "https://pontospravoar.com/?p=153600",
+      "https://pontospravoar.com/?p=153838",
+      "https://pontospravoar.com/?p=153605",
+      "https://pontospravoar.com/?p=153834"
     ],
     "explorar_ultima_execucao": "2026-12-05T01:33:35+00:00",
     "resumo_ultimo_envio": "2026-11-29"
@@ -4902,6 +4913,10 @@
       },
       {
         "quando": "2026-12-05T13:10:59+00:00",
+        "preco": 884.0
+      },
+      {
+        "quando": "2026-12-05T18:59:13+00:00",
         "preco": 884.0
       }
     ],
