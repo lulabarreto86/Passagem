@@ -1449,10 +1449,13 @@
       "https://passageirodeprimeira.com/?p=587926",
       "https://pontospravoar.com/?p=153899",
       "https://pontospravoar.com/?p=95470",
-      "https://pontospravoar.com/?p=153867"
+      "https://pontospravoar.com/?p=153867",
+      "https://passageirodeprimeira.com/?p=589136",
+      "https://pontospravoar.com/?p=94820",
+      "https://pontospravoar.com/?p=153878"
     ],
     "explorar_ultima_execucao": "2026-12-06T01:20:33+00:00",
-    "resumo_ultimo_envio": "2026-11-29"
+    "resumo_ultimo_envio": "2026-12-06"
   },
   "NAT-Los Angeles_2027-04_7a15dias_google_explore": {
     "precos": [
@@ -5110,6 +5113,10 @@
       },
       {
         "quando": "2026-12-06T07:18:59+00:00",
+        "preco": 884.0
+      },
+      {
+        "quando": "2026-12-06T13:05:40+00:00",
         "preco": 884.0
       }
     ],
