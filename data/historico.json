@@ -468,14 +468,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://passageirodeprimeira.com/?p=581814",
-      "https://passageirodeprimeira.com/?p=581797",
-      "https://passageirodeprimeira.com/?p=581245",
-      "https://passageirodeprimeira.com/?p=581777",
-      "https://passageirodeprimeira.com/?p=461094",
-      "https://passageirodeprimeira.com/?p=581528",
-      "https://passageirodeprimeira.com/?p=580009",
-      "https://passageirodeprimeira.com/?p=581711",
       "https://passageirodeprimeira.com/?p=581107",
       "https://passageirodeprimeira.com/?p=463079",
       "https://passageirodeprimeira.com/?p=581695",
@@ -1467,7 +1459,15 @@
       "https://passageirodeprimeira.com/?p=588920",
       "https://pontospravoar.com/?p=153971",
       "https://pontospravoar.com/?p=153963",
-      "https://pontospravoar.com/?p=153958"
+      "https://pontospravoar.com/?p=153958",
+      "https://passageirodeprimeira.com/?p=589609",
+      "https://passageirodeprimeira.com/?p=589150",
+      "https://passageirodeprimeira.com/?p=589583",
+      "https://passageirodeprimeira.com/?p=589542",
+      "https://passageirodeprimeira.com/?p=589221",
+      "https://pontospravoar.com/?p=153993",
+      "https://pontospravoar.com/?p=154000",
+      "https://pontospravoar.com/?p=153990"
     ],
     "explorar_ultima_execucao": "2026-12-07T01:23:39+00:00",
     "resumo_ultimo_envio": "2026-12-06"
@@ -5272,6 +5272,10 @@
       },
       {
         "quando": "2026-12-07T07:44:02+00:00",
+        "preco": 884.0
+      },
+      {
+        "quando": "2026-12-07T13:28:59+00:00",
         "preco": 884.0
       }
     ],
