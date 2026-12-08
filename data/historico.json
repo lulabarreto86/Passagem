@@ -472,27 +472,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=647208",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=647199",
-      "https://www.melhoresdestinos.com.br/?p=647112",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=647174",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=647169",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=647160",
-      "https://www.melhoresdestinos.com.br/?p=647067",
-      "https://www.melhoresdestinos.com.br/?p=646894",
-      "https://passageirodeprimeira.com/?p=581840",
-      "https://pontospravoar.com/?p=149526",
-      "https://passageirodeprimeira.com/?p=581861",
-      "https://passageirodeprimeira.com/?p=580943",
-      "https://passageirodeprimeira.com/?p=581877",
-      "https://passageirodeprimeira.com/?p=579775",
-      "https://passageirodeprimeira.com/?p=581900",
-      "https://passageirodeprimeira.com/?p=581897",
-      "https://passageirodeprimeira.com/?p=581921",
-      "https://passageirodeprimeira.com/?p=581881",
-      "https://passageirodeprimeira.com/?p=581848",
-      "https://pontospravoar.com/?p=149849",
-      "https://pontospravoar.com/?p=149876",
       "https://pontospravoar.com/?p=149881",
       "https://pontospravoar.com/?p=149859",
       "https://pontospravoar.com/?p=149846",
@@ -1471,7 +1450,28 @@
       "https://pontospravoar.com/?p=154169",
       "https://pontospravoar.com/?p=153961",
       "https://pontospravoar.com/?p=154154",
-      "https://pontospravoar.com/?p=153846"
+      "https://pontospravoar.com/?p=153846",
+      "https://passageirodeprimeira.com/?p=590116",
+      "https://passageirodeprimeira.com/?p=590090",
+      "https://passageirodeprimeira.com/?p=590062",
+      "https://passageirodeprimeira.com/?p=590037",
+      "https://passageirodeprimeira.com/?p=589940",
+      "https://passageirodeprimeira.com/?p=589997",
+      "https://passageirodeprimeira.com/?p=589987",
+      "https://passageirodeprimeira.com/?p=589954",
+      "https://passageirodeprimeira.com/?p=589642",
+      "https://passageirodeprimeira.com/?p=589894",
+      "https://pontospravoar.com/?p=154210",
+      "https://pontospravoar.com/?p=154272",
+      "https://pontospravoar.com/?p=154262",
+      "https://pontospravoar.com/?p=154211",
+      "https://pontospravoar.com/?p=154254",
+      "https://pontospravoar.com/?p=154190",
+      "https://pontospravoar.com/?p=154222",
+      "https://pontospravoar.com/?p=154172",
+      "https://pontospravoar.com/?p=153985",
+      "https://pontospravoar.com/?p=154204",
+      "https://pontospravoar.com/?p=154182"
     ],
     "explorar_ultima_execucao": "2026-12-08T01:26:41+00:00",
     "resumo_ultimo_envio": "2026-12-06"
@@ -5556,6 +5556,10 @@
       },
       {
         "quando": "2026-12-08T13:27:24+00:00",
+        "preco": 884.0
+      },
+      {
+        "quando": "2026-12-08T19:08:56+00:00",
         "preco": 884.0
       }
     ],
