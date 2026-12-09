@@ -476,26 +476,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://passageirodeprimeira.com/?p=464733",
-      "https://passageirodeprimeira.com/?p=582142",
-      "https://passageirodeprimeira.com/?p=581408",
-      "https://passageirodeprimeira.com/?p=581578",
-      "https://passageirodeprimeira.com/?p=581815",
-      "https://pontospravoar.com/?p=149820",
-      "https://pontospravoar.com/?p=149932",
-      "https://pontospravoar.com/?p=149912",
-      "https://pontospravoar.com/?p=149775",
-      "https://pontospravoar.com/?p=149853",
-      "https://pontospravoar.com/?p=149780",
-      "https://pontospravoar.com/?p=149901",
-      "https://passageirodeprimeira.com/?p=581996",
-      "https://passageirodeprimeira.com/?p=582075",
-      "https://pontospravoar.com/?p=149799",
-      "https://pontospravoar.com/?p=149979",
-      "https://passageirodeprimeira.com/?p=580972",
-      "https://passageirodeprimeira.com/?p=581084",
-      "https://passageirodeprimeira.com/?p=581681",
-      "https://passageirodeprimeira.com/?p=581360",
       "https://passageirodeprimeira.com/?p=581931",
       "https://passageirodeprimeira.com/?p=580818",
       "https://pontospravoar.com/?p=150026",
@@ -1475,7 +1455,27 @@
       "https://pontospravoar.com/?p=154290",
       "https://pontospravoar.com/?p=154286",
       "https://pontospravoar.com/?p=154166",
-      "https://pontospravoar.com/?p=154279"
+      "https://pontospravoar.com/?p=154279",
+      "https://passageirodeprimeira.com/?p=590335",
+      "https://passageirodeprimeira.com/?p=590279",
+      "https://passageirodeprimeira.com/?p=590297",
+      "https://passageirodeprimeira.com/?p=590125",
+      "https://passageirodeprimeira.com/?p=589950",
+      "https://pontospravoar.com/?p=154394",
+      "https://pontospravoar.com/?p=154382",
+      "https://pontospravoar.com/?p=154305",
+      "https://pontospravoar.com/?p=154345",
+      "https://pontospravoar.com/?p=154325",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652997",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652991",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652888",
+      "https://www.melhoresdestinos.com.br/?p=647325",
+      "https://www.melhoresdestinos.com.br/?p=651950",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652980",
+      "https://www.melhoresdestinos.com.br/?p=652937",
+      "https://www.melhoresdestinos.com.br/?p=652680",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652903",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=652918"
     ],
     "explorar_ultima_execucao": "2026-12-09T01:29:54+00:00",
     "resumo_ultimo_envio": "2026-12-06"
@@ -5756,6 +5756,10 @@
       },
       {
         "quando": "2026-12-09T07:56:00+00:00",
+        "preco": 884.0
+      },
+      {
+        "quando": "2026-12-09T13:46:22+00:00",
         "preco": 884.0
       }
     ],
