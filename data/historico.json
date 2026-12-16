@@ -214,6 +214,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 2493.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 2489.0
       }
     ],
     "ultimo_alerta": {
@@ -498,6 +502,10 @@
       {
         "quando": "2026-12-11T01:47:43+00:00",
         "preco": 1073.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 1092.0
       }
     ],
     "ultimo_alerta": {
@@ -512,64 +520,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://passageirodeprimeira.com/?p=583600",
-      "https://passageirodeprimeira.com/?p=583473",
-      "https://passageirodeprimeira.com/?p=583508",
-      "https://passageirodeprimeira.com/?p=336886",
-      "https://passageirodeprimeira.com/?p=462749",
-      "https://passageirodeprimeira.com/?p=583361",
-      "https://passageirodeprimeira.com/?p=583444",
-      "https://passageirodeprimeira.com/?p=583307",
-      "https://passageirodeprimeira.com/?p=583410",
-      "https://pontospravoar.com/?p=150884",
-      "https://pontospravoar.com/?p=150939",
-      "https://pontospravoar.com/?p=150868",
-      "https://pontospravoar.com/?p=150925",
-      "https://pontospravoar.com/?p=150824",
-      "https://pontospravoar.com/?p=150892",
-      "https://pontospravoar.com/?p=150585",
-      "https://pontospravoar.com/?p=150804",
-      "https://pontospravoar.com/?p=150328",
-      "https://pontospravoar.com/?p=150858",
-      "https://pontospravoar.com/?p=150847",
-      "https://pontospravoar.com/?p=150801",
-      "https://pontospravoar.com/?p=150717",
-      "https://pontospravoar.com/?p=150815",
-      "https://www.melhoresdestinos.com.br/?p=648568",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648462",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648608",
-      "https://www.melhoresdestinos.com.br/?p=648541",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648250",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648606",
-      "https://www.melhoresdestinos.com.br/?p=647979",
-      "https://www.melhoresdestinos.com.br/?p=647999",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648563",
-      "https://www.melhoresdestinos.com.br/?p=648194",
-      "https://passageirodeprimeira.com/?p=583051",
-      "https://passageirodeprimeira.com/?p=583359",
-      "https://passageirodeprimeira.com/?p=581256",
-      "https://pontospravoar.com/?p=150877",
-      "https://pontospravoar.com/?p=150869",
-      "https://pontospravoar.com/?p=150407",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=648700",
-      "https://www.melhoresdestinos.com.br/?p=648390",
-      "https://www.melhoresdestinos.com.br/?p=648516",
-      "https://passageirodeprimeira.com/?p=582722",
-      "https://passageirodeprimeira.com/?p=333369",
-      "https://passageirodeprimeira.com/?p=582196",
-      "https://passageirodeprimeira.com/?p=582989",
-      "https://passageirodeprimeira.com/?p=582687",
-      "https://passageirodeprimeira.com/?p=583515",
-      "https://pontospravoar.com/?p=151008",
-      "https://pontospravoar.com/?p=151005",
-      "https://pontospravoar.com/?p=150673",
-      "https://pontospravoar.com/?p=150981",
-      "https://pontospravoar.com/?p=150590",
-      "https://passageirodeprimeira.com/?p=582685",
-      "https://pontospravoar.com/?p=151019",
-      "https://pontospravoar.com/?p=151025",
-      "https://pontospravoar.com/?p=151013",
-      "https://passageirodeprimeira.com/?p=583299",
       "https://passageirodeprimeira.com/?p=583697",
       "https://pontospravoar.com/?p=150853",
       "https://pontospravoar.com/?p=150594",
@@ -1511,9 +1461,67 @@
       "https://pontospravoar.com/?p=155001",
       "https://pontospravoar.com/?p=154499",
       "https://pontospravoar.com/?p=154982",
-      "https://pontospravoar.com/?p=154967"
+      "https://pontospravoar.com/?p=154967",
+      "https://passageirodeprimeira.com/?p=591726",
+      "https://passageirodeprimeira.com/?p=590923",
+      "https://passageirodeprimeira.com/?p=591634",
+      "https://passageirodeprimeira.com/?p=592065",
+      "https://passageirodeprimeira.com/?p=592017",
+      "https://passageirodeprimeira.com/?p=591997",
+      "https://passageirodeprimeira.com/?p=591774",
+      "https://passageirodeprimeira.com/?p=591971",
+      "https://passageirodeprimeira.com/?p=591900",
+      "https://passageirodeprimeira.com/?p=590792",
+      "https://passageirodeprimeira.com/?p=592000",
+      "https://passageirodeprimeira.com/?p=591889",
+      "https://passageirodeprimeira.com/?p=591799",
+      "https://passageirodeprimeira.com/?p=591907",
+      "https://passageirodeprimeira.com/?p=591812",
+      "https://passageirodeprimeira.com/?p=591821",
+      "https://passageirodeprimeira.com/?p=591778",
+      "https://passageirodeprimeira.com/?p=591863",
+      "https://passageirodeprimeira.com/?p=591822",
+      "https://passageirodeprimeira.com/?p=591857",
+      "https://passageirodeprimeira.com/?p=591818",
+      "https://passageirodeprimeira.com/?p=591489",
+      "https://passageirodeprimeira.com/?p=591695",
+      "https://passageirodeprimeira.com/?p=591458",
+      "https://passageirodeprimeira.com/?p=591723",
+      "https://passageirodeprimeira.com/?p=591493",
+      "https://passageirodeprimeira.com/?p=591435",
+      "https://passageirodeprimeira.com/?p=591551",
+      "https://passageirodeprimeira.com/?p=591609",
+      "https://passageirodeprimeira.com/?p=591627",
+      "https://pontospravoar.com/?p=155195",
+      "https://pontospravoar.com/?p=154498",
+      "https://pontospravoar.com/?p=155371",
+      "https://pontospravoar.com/?p=155239",
+      "https://pontospravoar.com/?p=155301",
+      "https://pontospravoar.com/?p=155354",
+      "https://pontospravoar.com/?p=155345",
+      "https://pontospravoar.com/?p=155389",
+      "https://pontospravoar.com/?p=155339",
+      "https://pontospravoar.com/?p=155336",
+      "https://pontospravoar.com/?p=155314",
+      "https://pontospravoar.com/?p=153979",
+      "https://pontospravoar.com/?p=155262",
+      "https://pontospravoar.com/?p=155316",
+      "https://pontospravoar.com/?p=155260",
+      "https://pontospravoar.com/?p=155290",
+      "https://pontospravoar.com/?p=155233",
+      "https://pontospravoar.com/?p=155278",
+      "https://pontospravoar.com/?p=155242",
+      "https://pontospravoar.com/?p=155192",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653744",
+      "https://www.melhoresdestinos.com.br/?p=230676",
+      "https://www.melhoresdestinos.com.br/?p=474084",
+      "https://www.melhoresdestinos.com.br/?p=650595",
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=653712",
+      "https://www.melhoresdestinos.com.br/?p=632973",
+      "https://www.melhoresdestinos.com.br/?p=653487",
+      "https://www.melhoresdestinos.com.br/?p=648119"
     ],
-    "explorar_ultima_execucao": "2026-12-13T13:22:49+00:00",
+    "explorar_ultima_execucao": "2026-12-16T05:57:04+00:00",
     "resumo_ultimo_envio": "2026-12-13"
   },
   "NAT-Los Angeles_2027-04_7a15dias_google_explore": {
@@ -1609,6 +1617,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 6928.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 6988.0
       }
     ],
     "ultimo_alerta": null,
@@ -1723,6 +1735,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 5328.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 5615.0
       }
     ],
     "ultimo_alerta": null,
@@ -1841,6 +1857,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 6304.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 6367.0
       }
     ],
     "ultimo_alerta": null,
@@ -1959,6 +1979,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 4253.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 4587.0
       }
     ],
     "ultimo_alerta": {
@@ -2068,6 +2092,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 7377.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 7422.0
       }
     ],
     "ultimo_alerta": {
@@ -2193,6 +2221,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 5391.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 5420.0
       }
     ],
     "ultimo_alerta": {
@@ -2318,6 +2350,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 5391.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 5429.0
       }
     ],
     "ultimo_alerta": {
@@ -2443,6 +2479,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 4843.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 4876.0
       }
     ],
     "ultimo_alerta": null,
@@ -2565,6 +2605,10 @@
       {
         "quando": "2026-12-13T13:21:45+00:00",
         "preco": 5222.0
+      },
+      {
+        "quando": "2026-12-16T05:56:28+00:00",
+        "preco": 5262.0
       }
     ],
     "ultimo_alerta": {
@@ -2690,6 +2734,10 @@
       {
         "quando": "2026-12-12T01:45:13+00:00",
         "preco": 4989.0
+      },
+      {
+        "quando": "2026-12-16T05:56:28+00:00",
+        "preco": 4569.0
       }
     ],
     "ultimo_alerta": null,
@@ -2816,6 +2864,10 @@
       {
         "quando": "2026-12-13T13:21:45+00:00",
         "preco": 6603.0
+      },
+      {
+        "quando": "2026-12-16T05:56:28+00:00",
+        "preco": 6649.0
       }
     ],
     "ultimo_alerta": null,
@@ -2938,6 +2990,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 8097.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 7884.0
       }
     ],
     "ultimo_alerta": {
@@ -3059,6 +3115,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4884.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4922.0
       }
     ],
     "ultimo_alerta": {
@@ -3188,6 +3248,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 5194.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 6725.0
       }
     ],
     "ultimo_alerta": null,
@@ -3314,6 +3378,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 5367.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 5399.0
       }
     ],
     "ultimo_alerta": null,
@@ -3436,6 +3504,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 5661.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 5658.0
       }
     ],
     "ultimo_alerta": {
@@ -3565,6 +3637,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4269.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4458.0
       }
     ],
     "ultimo_alerta": null,
@@ -3695,6 +3771,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 5249.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 5286.0
       }
     ],
     "ultimo_alerta": null,
@@ -3777,6 +3857,10 @@
       {
         "quando": "2026-12-11T01:47:43+00:00",
         "preco": 8640.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 8576.0
       }
     ],
     "ultimo_alerta": null,
@@ -4029,6 +4113,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4972.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4657.0
       }
     ],
     "ultimo_alerta": {
@@ -4158,6 +4246,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4321.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4351.0
       }
     ],
     "ultimo_alerta": null,
@@ -4252,6 +4344,10 @@
       {
         "quando": "2026-12-11T01:47:43+00:00",
         "preco": 5328.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 5618.0
       }
     ],
     "ultimo_alerta": null,
@@ -4378,6 +4474,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4608.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4841.0
       }
     ],
     "ultimo_alerta": null,
@@ -4488,6 +4588,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 4676.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 4708.0
       }
     ],
     "ultimo_alerta": null,
@@ -4586,6 +4690,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 5401.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 5437.0
       }
     ],
     "ultimo_alerta": null,
@@ -4688,6 +4796,10 @@
       {
         "quando": "2026-12-13T13:21:45+00:00",
         "preco": 3253.0
+      },
+      {
+        "quando": "2026-12-16T05:56:28+00:00",
+        "preco": 3278.0
       }
     ],
     "ultimo_alerta": {
@@ -5187,6 +5299,10 @@
       {
         "quando": "2026-12-13T13:21:45+00:00",
         "preco": 6791.0
+      },
+      {
+        "quando": "2026-12-16T05:56:28+00:00",
+        "preco": 6832.0
       }
     ],
     "ultimo_alerta": null,
@@ -5475,6 +5591,10 @@
       {
         "quando": "2026-12-12T01:45:44+00:00",
         "preco": 7836.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 7588.0
       }
     ],
     "ultimo_alerta": null,
@@ -5545,6 +5665,10 @@
       {
         "quando": "2026-12-13T13:20:56+00:00",
         "preco": 1213.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 1420.0
       }
     ],
     "ultimo_alerta": null,
@@ -5911,6 +6035,10 @@
       {
         "quando": "2026-12-11T01:46:49+00:00",
         "preco": 6845.0
+      },
+      {
+        "quando": "2026-12-16T05:55:27+00:00",
+        "preco": 6507.0
       }
     ],
     "ultimo_alerta": null,
@@ -6017,6 +6145,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 5026.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 5077.0
       }
     ],
     "ultimo_alerta": null,
@@ -6043,6 +6175,10 @@
       {
         "quando": "2026-12-08T01:26:41+00:00",
         "preco": 8115.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 8248.0
       }
     ],
     "ultimo_alerta": null,
@@ -6107,6 +6243,10 @@
       {
         "quando": "2026-12-11T01:47:43+00:00",
         "preco": 8152.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 8260.0
       }
     ],
     "ultimo_alerta": null,
@@ -6179,6 +6319,10 @@
       {
         "quando": "2026-12-13T13:22:49+00:00",
         "preco": 6870.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 6929.0
       }
     ],
     "ultimo_alerta": null,
@@ -6231,6 +6375,10 @@
       {
         "quando": "2026-12-11T01:47:43+00:00",
         "preco": 6864.0
+      },
+      {
+        "quando": "2026-12-16T05:57:04+00:00",
+        "preco": 6969.0
       }
     ],
     "ultimo_alerta": null,
