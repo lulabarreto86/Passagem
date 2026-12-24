@@ -575,7 +575,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://pontospravoar.com/?p=152344",
       "https://pontospravoar.com/?p=152148",
       "https://pontospravoar.com/?p=152121",
       "https://pontospravoar.com/?p=152295",
@@ -1574,7 +1573,8 @@
       "https://www.melhoresdestinos.com.br/?post_type=promocao&p=655481",
       "https://www.melhoresdestinos.com.br/?p=655225",
       "https://www.melhoresdestinos.com.br/?p=586136",
-      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=655441"
+      "https://www.melhoresdestinos.com.br/?post_type=promocao&p=655441",
+      "https://pontospravoar.com/?p=156521"
     ],
     "explorar_ultima_execucao": "2026-12-23T13:41:02+00:00",
     "resumo_ultimo_envio": "2026-12-20"
@@ -7425,6 +7425,10 @@
       },
       {
         "quando": "2026-12-23T22:52:21+00:00",
+        "preco": 967.0
+      },
+      {
+        "quando": "2026-12-24T05:57:53+00:00",
         "preco": 967.0
       }
     ],
