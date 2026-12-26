@@ -619,20 +619,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://passageirodeprimeira.com/?p=587108",
-      "https://passageirodeprimeira.com/?p=587366",
-      "https://passageirodeprimeira.com/?p=587237",
-      "https://passageirodeprimeira.com/?p=586779",
-      "https://passageirodeprimeira.com/?p=587341",
-      "https://passageirodeprimeira.com/?p=586908",
-      "https://passageirodeprimeira.com/?p=586939",
-      "https://passageirodeprimeira.com/?p=586898",
-      "https://passageirodeprimeira.com/?p=586787",
-      "https://passageirodeprimeira.com/?p=587023",
-      "https://passageirodeprimeira.com/?p=587185",
-      "https://passageirodeprimeira.com/?p=587148",
-      "https://passageirodeprimeira.com/?p=587116",
-      "https://passageirodeprimeira.com/?p=586926",
       "https://passageirodeprimeira.com/?p=586964",
       "https://pontospravoar.com/?p=152796",
       "https://pontospravoar.com/?p=151694",
@@ -1618,7 +1604,21 @@
       "https://pontospravoar.com/?p=156996",
       "https://passageirodeprimeira.com/?p=594294",
       "https://pontospravoar.com/?p=156959",
-      "https://pontospravoar.com/?p=156974"
+      "https://pontospravoar.com/?p=156974",
+      "https://passageirodeprimeira.com/?p=594712",
+      "https://passageirodeprimeira.com/?p=594229",
+      "https://passageirodeprimeira.com/?p=594210",
+      "https://passageirodeprimeira.com/?p=594299",
+      "https://passageirodeprimeira.com/?p=591402",
+      "https://pontospravoar.com/?p=156679",
+      "https://pontospravoar.com/?p=157078",
+      "https://pontospravoar.com/?p=156914",
+      "https://pontospravoar.com/?p=157071",
+      "https://pontospravoar.com/?p=156798",
+      "https://pontospravoar.com/?p=156644",
+      "https://pontospravoar.com/?p=157036",
+      "https://pontospravoar.com/?p=156787",
+      "https://pontospravoar.com/?p=156980"
     ],
     "explorar_ultima_execucao": "2026-12-26T12:55:55+00:00",
     "resumo_ultimo_envio": "2026-12-20"
@@ -7880,6 +7880,10 @@
       },
       {
         "quando": "2026-12-26T12:55:14+00:00",
+        "preco": 967.0
+      },
+      {
+        "quando": "2026-12-26T21:44:19+00:00",
         "preco": 967.0
       }
     ],
