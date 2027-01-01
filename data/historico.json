@@ -112,6 +112,10 @@
       {
         "quando": "2027-01-01T06:44:46+00:00",
         "preco": 771.0
+      },
+      {
+        "quando": "2027-01-01T19:47:11+00:00",
+        "preco": 771.0
       }
     ],
     "ultimo_alerta": null,
@@ -691,19 +695,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://pontospravoar.com/?p=153364",
-      "https://pontospravoar.com/?p=153308",
-      "https://pontospravoar.com/?p=153304",
-      "https://pontospravoar.com/?p=153338",
-      "https://pontospravoar.com/?p=153381",
-      "https://pontospravoar.com/?p=147094",
-      "https://passageirodeprimeira.com/?p=588505",
-      "https://passageirodeprimeira.com/?p=588664",
-      "https://passageirodeprimeira.com/?p=586847",
-      "https://passageirodeprimeira.com/?p=588482",
-      "https://passageirodeprimeira.com/?p=587965",
-      "https://passageirodeprimeira.com/?p=588336",
-      "https://pontospravoar.com/?p=153463",
       "https://pontospravoar.com/?p=153394",
       "https://pontospravoar.com/?p=153414",
       "https://pontospravoar.com/?p=153386",
@@ -1690,7 +1681,20 @@
       "https://pontospravoar.com/?p=157596",
       "https://pontospravoar.com/?p=155491",
       "https://pontospravoar.com/?p=157561",
-      "https://pontospravoar.com/?p=157545"
+      "https://pontospravoar.com/?p=157545",
+      "https://passageirodeprimeira.com/?p=595613",
+      "https://passageirodeprimeira.com/?p=595243",
+      "https://passageirodeprimeira.com/?p=595831",
+      "https://passageirodeprimeira.com/?p=595380",
+      "https://pontospravoar.com/?p=157678",
+      "https://pontospravoar.com/?p=157681",
+      "https://pontospravoar.com/?p=157652",
+      "https://pontospravoar.com/?p=157675",
+      "https://pontospravoar.com/?p=157379",
+      "https://pontospravoar.com/?p=157640",
+      "https://pontospravoar.com/?p=157372",
+      "https://pontospravoar.com/?p=157393",
+      "https://pontospravoar.com/?p=157599"
     ],
     "explorar_ultima_execucao": "2026-12-31T23:31:37+00:00",
     "resumo_ultimo_envio": "2026-12-27"
