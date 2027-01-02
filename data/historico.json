@@ -120,6 +120,10 @@
       {
         "quando": "2027-01-02T06:01:50+00:00",
         "preco": 771.0
+      },
+      {
+        "quando": "2027-01-02T13:35:38+00:00",
+        "preco": 771.0
       }
     ],
     "ultimo_alerta": null,
@@ -711,10 +715,6 @@
   },
   "_meta": {
     "milhas_vistos": [
-      "https://pontospravoar.com/?p=153414",
-      "https://pontospravoar.com/?p=153386",
-      "https://pontospravoar.com/?p=153428",
-      "https://pontospravoar.com/?p=153252",
       "https://passageirodeprimeira.com/?p=588779",
       "https://passageirodeprimeira.com/?p=588832",
       "https://passageirodeprimeira.com/?p=588857",
@@ -1710,7 +1710,11 @@
       "https://pontospravoar.com/?p=157372",
       "https://pontospravoar.com/?p=157393",
       "https://pontospravoar.com/?p=157599",
-      "https://pontospravoar.com/?p=156918"
+      "https://pontospravoar.com/?p=156918",
+      "https://passageirodeprimeira.com/?p=595364",
+      "https://pontospravoar.com/?p=157663",
+      "https://pontospravoar.com/?p=157374",
+      "https://pontospravoar.com/?p=157609"
     ],
     "explorar_ultima_execucao": "2027-01-02T06:02:38+00:00",
     "resumo_ultimo_envio": "2026-12-27"
